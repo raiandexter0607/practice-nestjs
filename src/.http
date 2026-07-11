@@ -1,3 +1,0 @@
-### Get User Profile
-GET http://localhost:3000
-Authorization: Bearer your_token_here
